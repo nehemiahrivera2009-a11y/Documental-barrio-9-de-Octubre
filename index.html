@@ -3,156 +3,307 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Documental - Barrio 9 de Octubre</title>
+<title>Historia del Barrio 9 de Octubre</title>
 
 <style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background: #101820;
-    color: white;
+    background: #f4f1e9;
+    color: #243238;
 }
 
-header {
-    background: linear-gradient(135deg, #102b3f, #176b70);
-    text-align: center;
-    padding: 65px 20px;
-}
-
-header h1 {
-    font-size: 38px;
-    color: #f4d58d;
-    margin-bottom: 15px;
-}
-
-header p {
-    font-size: 18px;
-}
-
+/* MENU */
 nav {
-    background: #09141d;
-    padding: 18px;
-    text-align: center;
+    background: #102b35;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 12px;
     font-weight: bold;
 }
 
 nav a:hover {
-    color: #f4d58d;
+    color: #e6bd76;
 }
 
-section {
-    max-width: 950px;
-    margin: auto;
-    padding: 45px 20px;
-}
-
-h2 {
-    color: #f4d58d;
-    margin-bottom: 20px;
+/* PORTADA */
+.portada {
+    min-height: 480px;
+    background: linear-gradient(
+        rgba(5,25,35,.75),
+        rgba(5,25,35,.75)
+    ), url("portada.jpg") center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
+    padding: 40px 20px;
+    color: white;
 }
 
-p {
-    line-height: 1.8;
-    color: #ddd;
+.portada h1 {
+    font-size: 48px;
+    color: #f2cb83;
+    margin-bottom: 20px;
+}
+
+.portada p {
+    font-size: 19px;
+    max-width: 700px;
+    line-height: 1.7;
+}
+
+.boton {
+    display: inline-block;
+    background: #d5a85b;
+    color: #102b35;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+/* SECCIONES */
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.titulo {
+    text-align: center;
+    color: #174b52;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.texto {
+    font-size: 17px;
+    line-height: 1.9;
     text-align: justify;
 }
 
-.video {
-    background: #1c303b;
-    padding: 20px;
+/* TARJETAS */
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 25px;
     border-radius: 15px;
+    box-shadow: 0 4px 15px #00000015;
+    text-align: center;
+}
+
+.tarjeta h3 {
+    color: #b27b36;
+    margin-bottom: 15px;
+}
+
+/* VIDEO */
+.video-contenedor {
+    background: #102b35;
+    padding: 25px;
+    border-radius: 18px;
 }
 
 video {
     width: 100%;
-    border-radius: 10px;
+    border-radius: 12px;
 }
 
+/* GALERIA */
 .galeria {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 15px;
+    gap: 18px;
 }
 
 .galeria img {
     width: 100%;
-    height: 190px;
+    height: 220px;
     object-fit: cover;
-    border-radius: 12px;
+    border-radius: 14px;
+    transition: .3s;
 }
 
+.galeria img:hover {
+    transform: scale(1.04);
+}
+
+/* INTEGRANTES */
 .integrantes {
-    background: #1c303b;
-    padding: 25px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.persona {
+    background: white;
+    padding: 30px;
     border-radius: 15px;
     text-align: center;
+    width: 300px;
+    box-shadow: 0 4px 15px #00000015;
 }
 
+.persona h3 {
+    color: #174b52;
+    margin-bottom: 12px;
+}
+
+/* FOOTER */
 footer {
-    background: #09141d;
-    padding: 25px;
+    background: #102b35;
+    color: white;
+    padding: 35px 20px;
     text-align: center;
-    color: #f4d58d;
+    line-height: 1.8;
 }
 
+footer span {
+    color: #f2cb83;
+}
+
+@media(max-width:600px) {
+    .portada h1 {
+        font-size: 34px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+}
 </style>
 </head>
 
 <body>
 
-<header>
-    <h1>BARRIO 9 DE OCTUBRE</h1>
-    <p>Un recorrido por nuestra historia, cultura y tradiciones</p>
-    <p>Anconcito - Santa Elena, Ecuador</p>
-</header>
-
+<!-- MENU -->
 <nav>
     <a href="#inicio">Inicio</a>
     <a href="#historia">Historia</a>
+    <a href="#tradiciones">Tradiciones</a>
     <a href="#video">Documental</a>
     <a href="#galeria">Galería</a>
     <a href="#integrantes">Integrantes</a>
 </nav>
 
-<section id="inicio">
-    <h2>Bienvenidos a nuestro documental</h2>
+<!-- PORTADA -->
+<header class="portada" id="inicio">
+    <h1>BARRIO 9 DE OCTUBRE</h1>
+
     <p>
-    Este proyecto tiene como finalidad conocer y dar a
-    conocer la historia del barrio 9 de Octubre de
-    Anconcito, recordando sus orígenes, sus primeros
-    habitantes, sus costumbres y los acontecimientos
-    que han marcado su desarrollo a través del tiempo.
+        Un viaje por nuestra historia, nuestras raíces,
+        costumbres y recuerdos que forman parte de
+        la identidad de nuestra comunidad.
+    </p>
+
+    <a href="#video" class="boton">
+        VER DOCUMENTAL
+    </a>
+</header>
+
+<!-- PRESENTACION -->
+<section>
+    <h2 class="titulo">Bienvenidos a nuestro documental</h2>
+
+    <p class="texto">
+        Este proyecto audiovisual tiene como propósito
+        conocer y compartir la historia del barrio
+        9 de Octubre de Anconcito. A través de los
+        testimonios de sus habitantes, fotografías
+        y recuerdos, buscamos conservar la memoria
+        de nuestra comunidad y reconocer la importancia
+        de sus raíces.
     </p>
 </section>
 
+<!-- HISTORIA -->
 <section id="historia">
-    <h2>Historia del barrio</h2>
-    <p>
-    El barrio 9 de Octubre forma parte de la historia
-    de Anconcito. Sus primeros habitantes contribuyeron
-    al crecimiento de la comunidad mediante el trabajo,
-    la pesca, la convivencia y el esfuerzo diario.
-    Con el paso de los años, el barrio fue creciendo
-    y desarrollándose, conservando recuerdos,
-    experiencias y tradiciones de sus habitantes.
+    <h2 class="titulo">Nuestra historia</h2>
+
+    <p class="texto">
+        El barrio 9 de Octubre forma parte de la
+        historia y el crecimiento de Anconcito.
+        Sus primeros habitantes contribuyeron al
+        desarrollo de la comunidad mediante el trabajo,
+        la pesca, la unión y el esfuerzo diario.
+
+        Con el paso de los años, el barrio fue
+        creciendo y transformándose. Sus habitantes
+        han conservado recuerdos, experiencias y
+        tradiciones que forman parte de su identidad.
     </p>
 </section>
 
+<!-- TRADICIONES -->
+<section id="tradiciones">
+    <h2 class="titulo">Costumbres y tradiciones</h2>
+
+    <div class="tarjetas">
+
+        <div class="tarjeta">
+            <h3>La comunidad</h3>
+            <p>
+                La unión y colaboración de los vecinos
+                han sido importantes para el crecimiento
+                del barrio.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>El trabajo</h3>
+            <p>
+                El esfuerzo de sus habitantes y las
+                actividades relacionadas con la pesca
+                forman parte de su historia.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <h3>Los recuerdos</h3>
+            <p>
+                Las experiencias de los habitantes
+                mantienen viva la memoria de las
+                generaciones anteriores.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- VIDEO -->
 <section id="video">
-    <h2>Nuestro documental</h2>
-    <div class="video">
+    <h2 class="titulo">Nuestro documental</h2>
+
+    <div class="video-contenedor">
         <video controls>
             <source src="documental.mp4" type="video/mp4">
             Tu navegador no puede reproducir este video.
@@ -160,39 +311,49 @@ footer {
     </div>
 </section>
 
+<!-- GALERIA -->
 <section id="galeria">
-    <h2>Galería de fotografías</h2>
+    <h2 class="titulo">Galería de fotografías</h2>
+
     <div class="galeria">
         <img src="foto1.jpg" alt="Fotografía del barrio">
         <img src="foto2.jpg" alt="Habitantes del barrio">
         <img src="foto3.jpg" alt="Recuerdos de Anconcito">
+        <img src="foto4.jpg" alt="Comunidad de Anconcito">
     </div>
 </section>
 
-<section>
-    <h2>Nuestras tradiciones y recuerdos</h2>
-    <p>
-    Las costumbres, las reuniones comunitarias y las
-    experiencias compartidas forman parte de la identidad
-    del barrio. Los relatos de sus habitantes permiten
-    mantener viva la memoria de las generaciones pasadas
-    y transmitirla a los jóvenes.
-    </p>
-</section>
-
+<!-- INTEGRANTES -->
 <section id="integrantes">
-    <h2>Integrantes del proyecto</h2>
+    <h2 class="titulo">Integrantes del proyecto</h2>
+
     <div class="integrantes">
-        <p>Estudiantes: Nehemiah Samir Rivera Saltos y Karla Ester Agila Santos</p>
-        <p>Curso: __________________</p>
-        <p>Docente: __________________</p>
-        <p>Institución educativa: __________________</p>
+
+        <div class="persona">
+            <h3>Nehemiah Samir Rivera Saltos</h3>
+            <p>Estudiante</p>
+        </div>
+
+        <div class="persona">
+            <h3>Karla Ester Agila Santos</h3>
+            <p>Estudiante</p>
+        </div>
+
     </div>
 </section>
 
+<!-- PIE DE PAGINA -->
 <footer>
-    <p>Conociendo nuestras raíces y manteniendo viva nuestra historia.</p>
-    <p>Documental - Barrio 9 de Octubre de Anconcito</p>
+    <h2><span>9 DE OCTUBRE</span></h2>
+
+    <p>
+        Conociendo nuestras raíces y manteniendo
+        viva nuestra historia.
+    </p>
+
+    <p>Anconcito - Santa Elena - Ecuador</p>
+
+    <p>Proyecto documental | 2026</p>
 </footer>
 
 </body>
