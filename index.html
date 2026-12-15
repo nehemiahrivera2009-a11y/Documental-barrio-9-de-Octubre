@@ -126,21 +126,46 @@
       margin-top: 20px;
     }
 
+    /* GALERÍA DE FOTOGRAFÍAS */
+
     .galeria {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 18px;
-      margin-top: 25px;
+      align-items: stretch;
+      gap: 22px;
+      margin-top: 30px;
     }
 
-    .galeria img {
-      width: 230px;
+    .foto {
+      background: white;
+      width: 250px;
+      padding: 12px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px #0002;
+    }
+
+    .foto img {
+      width: 100%;
       height: 170px;
       object-fit: cover;
-      border-radius: 10px;
-      box-shadow: 0 3px 10px #0003;
+      border-radius: 8px;
+      display: block;
     }
+
+    .foto h3 {
+      color: #164653;
+      margin-top: 12px;
+      font-size: 18px;
+    }
+
+    .foto p {
+      text-align: center;
+      font-size: 14px;
+      margin-top: 5px;
+    }
+
+    /* INTEGRANTES */
 
     .integrantes {
       background: #e8e5dc;
@@ -176,6 +201,10 @@
       padding: 25px;
     }
 
+    footer p {
+      text-align: center;
+    }
+
     @media (max-width: 650px) {
       nav a {
         margin: 5px;
@@ -188,6 +217,11 @@
 
       section {
         padding: 40px 7%;
+      }
+
+      .foto {
+        width: 100%;
+        max-width: 320px;
       }
     }
   </style>
@@ -338,10 +372,35 @@
     </p>
 
     <div class="galeria">
-      <img src="Fotograf%C3%ADa%20del%20barrio.jpg" alt="Fotografía del barrio">
-      <img src="Habitantes.jpg" alt="Habitantes del barrio">
-      <img src="Lugares.jpg" alt="Lugares del barrio">
-      <img src="Recuerdos.jpg" alt="Recuerdos del barrio">
+
+      <div class="foto">
+        <img src="Fotograf%C3%ADa%20del%20barrio.jpg"
+             alt="Fotografía del barrio">
+        <h3>Fotografía del barrio</h3>
+        <p>Conociendo nuestro barrio y sus espacios.</p>
+      </div>
+
+      <div class="foto">
+        <img src="Habitantes.jpg"
+             alt="Habitantes del barrio">
+        <h3>Habitantes del barrio</h3>
+        <p>Personas que forman parte de nuestra comunidad.</p>
+      </div>
+
+      <div class="foto">
+        <img src="Lugares.jpg"
+             alt="Lugares del barrio">
+        <h3>Lugares de nuestra comunidad</h3>
+        <p>Espacios que representan la identidad del sector.</p>
+      </div>
+
+      <div class="foto">
+        <img src="Recuerdos.jpg"
+             alt="Recuerdos del barrio">
+        <h3>Recuerdos del barrio</h3>
+        <p>Momentos y experiencias que permanecen en la memoria.</p>
+      </div>
+
     </div>
   </section>
 
@@ -364,7 +423,6 @@
     </div>
 
     <p class="curso">Curso: 3ro A</p>
-
   </section>
 
   <footer>
