@@ -63,10 +63,9 @@ nav a:hover {
     text-align: center;
     padding: 40px 20px;
     color: white;
-
     background:
-    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
-    url("Portada.jpg") center/cover no-repeat;
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("Portada.jpg") center/cover no-repeat;
 }
 
 .portada h2 {
@@ -146,9 +145,11 @@ video {
     background: #172b35;
 }
 
+/* INTEGRANTES */
 .integrantes {
     display: flex;
     justify-content: center;
+    align-items: stretch;
     flex-wrap: wrap;
     gap: 25px;
 }
@@ -166,12 +167,15 @@ video {
     color: #244653;
 }
 
-.curso {
-    text-align: center !important;
-    font-size: 19px !important;
-    font-weight: bold;
-    color: #244653;
+/* CURSO: UNICO Y SEPARADO DE LOS NOMBRES */
+.curso-unico {
+    display: block;
+    width: 100%;
+    text-align: center;
     margin-top: 25px;
+    color: #244653;
+    font-size: 20px;
+    font-weight: bold;
 }
 
 footer {
@@ -226,7 +230,6 @@ footer p {
 <section>
     <div class="tarjeta">
         <h2>Bienvenidos a nuestro documental</h2>
-
         <p>
             Este proyecto tiene como propósito dar a conocer la historia y la
             identidad del barrio 9 de Octubre, ubicado en la parroquia
@@ -234,7 +237,6 @@ footer p {
             queremos mostrar los lugares, las experiencias y las vivencias
             que forman parte de nuestra comunidad.
         </p>
-
         <p>
             También buscamos rescatar los recuerdos de sus habitantes,
             conocer cómo ha cambiado el barrio con el paso de los años y
@@ -247,7 +249,6 @@ footer p {
 
 <section id="historia">
     <h2>Historia del Barrio 9 de Octubre</h2>
-
     <p>
         El barrio 9 de Octubre forma parte de la parroquia Anconcito,
         un lugar reconocido por su relación con las actividades pesqueras
@@ -255,7 +256,6 @@ footer p {
         esfuerzo de las familias que llegaron y se establecieron en este
         sector, formando poco a poco una comunidad.
     </p>
-
     <p>
         Sus primeros habitantes contribuyeron al desarrollo del barrio
         mediante el trabajo, la organización y la colaboración entre
@@ -263,7 +263,6 @@ footer p {
         sus viviendas y formando espacios que hoy representan parte de
         la identidad de esta comunidad.
     </p>
-
     <p>
         Conocer la historia del barrio nos permite valorar los cambios
         que ha tenido y recordar a las personas que ayudaron a construirlo.
@@ -274,7 +273,6 @@ footer p {
 
 <section id="tradiciones">
     <h2>Tradiciones y costumbres</h2>
-
     <p>
         Las costumbres del barrio se relacionan con la convivencia,
         la unión familiar y el compañerismo entre sus habitantes.
@@ -282,7 +280,6 @@ footer p {
         actividades comunitarias y mantienen relaciones que fortalecen
         la identidad del sector.
     </p>
-
     <p>
         Las reuniones familiares, las celebraciones y las actividades
         propias de la comunidad forman parte de los recuerdos de sus
@@ -290,7 +287,6 @@ footer p {
         generaciones conozcan las costumbres que se han mantenido
         con el paso del tiempo.
     </p>
-
     <p>
         Es importante conservar estas tradiciones porque representan
         la historia y la identidad de quienes forman parte del barrio.
@@ -301,7 +297,6 @@ footer p {
 
 <section id="documental">
     <h2>Nuestro documental</h2>
-
     <div class="tarjeta video">
         <p>
             En este espacio presentamos nuestro documental sobre el
@@ -309,7 +304,6 @@ footer p {
             conoceremos las experiencias de sus habitantes, sus
             recuerdos y los aspectos más importantes de la comunidad.
         </p>
-
         <video controls>
             <source src="documental.mp4" type="video/mp4">
             Tu navegador no puede reproducir este video.
@@ -319,7 +313,6 @@ footer p {
 
 <section id="galeria">
     <h2>Galería de fotografías</h2>
-
     <p>
         En esta galería mostramos algunas fotografías que permiten
         conocer los espacios, las personas y los recuerdos que forman
@@ -327,7 +320,6 @@ footer p {
     </p>
 
     <div class="galeria">
-
         <div class="foto">
             <img src="Barrio.jpg" alt="Fotografía del barrio">
             <h3>Fotografía del barrio</h3>
@@ -351,7 +343,6 @@ footer p {
             <h3>Recuerdos del barrio</h3>
             <p>Momentos y experiencias que permanecen en la memoria.</p>
         </div>
-
     </div>
 </section>
 
@@ -359,7 +350,6 @@ footer p {
     <h2>Integrantes del proyecto</h2>
 
     <div class="integrantes">
-
         <div class="integrante">
             <h3>Nehemiah Samir Rivera Saltos</h3>
         </div>
@@ -367,10 +357,11 @@ footer p {
         <div class="integrante">
             <h3>Karla Ester Agila Santos</h3>
         </div>
-
     </div>
 
-    <p class="curso">Curso: 3ro A</p>
+    <div class="curso-unico">
+        Curso: 3ro A
+    </div>
 </section>
 
 <footer>
