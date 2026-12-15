@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Documental - Barrio 9 de Octubre</title>
+  <title>Documental Barrio 9 de Octubre</title>
 
   <style>
     * {
@@ -53,9 +53,13 @@
       color: #e8bd62;
     }
 
+    /* PORTADA CON FOTOGRAFÍA */
+
     .portada {
-      background: linear-gradient(135deg, #164653, #0b2d36);
-      min-height: 420px;
+      background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("portada.jpg") center/cover no-repeat;
+      min-height: 450px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -90,6 +94,8 @@
       text-align: justify;
     }
 
+    /* TARJETAS */
+
     .tarjetas {
       display: flex;
       flex-wrap: wrap;
@@ -114,6 +120,8 @@
     .tarjeta p {
       text-align: center;
     }
+
+    /* DOCUMENTAL */
 
     .documental {
       background: #e8e5dc;
@@ -194,6 +202,8 @@
       display: block;
     }
 
+    /* PIE DE PÁGINA */
+
     footer {
       background: #123b46;
       color: white;
@@ -243,12 +253,16 @@
     <a href="#integrantes">Integrantes</a>
   </nav>
 
+  <!-- INICIO Y PORTADA -->
+
   <div class="portada" id="inicio">
     <div>
       <h2>Conociendo nuestro Barrio 9 de Octubre</h2>
       <p>Un recorrido por su historia, sus costumbres y los recuerdos de sus habitantes.</p>
     </div>
   </div>
+
+  <!-- PRESENTACIÓN -->
 
   <section>
     <h2>Bienvenidos a nuestro proyecto</h2>
@@ -268,6 +282,8 @@
       valorar sus esfuerzos y reconocer la importancia de nuestras raíces.
     </p>
   </section>
+
+  <!-- HISTORIA -->
 
   <section id="historia">
     <h2>Historia del barrio</h2>
@@ -296,6 +312,8 @@
       habitantes han contribuido a construir el lugar donde viven.
     </p>
   </section>
+
+  <!-- TRADICIONES -->
 
   <section id="tradiciones">
     <h2>Costumbres y tradiciones</h2>
@@ -339,6 +357,8 @@
     </div>
   </section>
 
+  <!-- DOCUMENTAL -->
+
   <section class="documental" id="documental">
     <h2>Nuestro documental</h2>
 
@@ -360,6 +380,8 @@
       Tu navegador no puede reproducir este video.
     </video>
   </section>
+
+  <!-- GALERÍA -->
 
   <section id="galeria">
     <h2>Galería de fotografías</h2>
@@ -400,6 +422,8 @@
     </div>
   </section>
 
+  <!-- INTEGRANTES -->
+
   <section class="integrantes" id="integrantes">
     <h2>Integrantes del proyecto</h2>
 
@@ -420,6 +444,8 @@
 
     <p class="curso">Curso: 3ro A</p>
   </section>
+
+  <!-- PIE DE PÁGINA -->
 
   <footer>
     <p>Proyecto documental - Barrio 9 de Octubre</p>
