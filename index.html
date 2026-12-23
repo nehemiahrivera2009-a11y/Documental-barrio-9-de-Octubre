@@ -133,16 +133,30 @@
       margin: 0;
     }
 
+    /* Reproductor de YouTube adaptable */
     .video {
-      text-align: center;
+      max-width: 850px;
+      margin: 25px auto 0;
     }
 
-    .video video {
+    .video-contenedor {
+      position: relative;
       width: 100%;
-      max-width: 850px;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
       border-radius: 12px;
-      margin-top: 15px;
       background: #172d35;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .video-contenedor iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
     }
 
     .fotos {
@@ -336,19 +350,24 @@
   <section id="documental">
     <h2>Documental</h2>
 
-    <div class="video">
-      <p>
-        En este documental conoceremos más sobre el Barrio 9 de Octubre,
-        su historia, sus habitantes, sus costumbres y los cambios que
-        ha tenido con el paso del tiempo. A través de entrevistas y
-        testimonios, conoceremos las experiencias de quienes forman
-        parte de esta comunidad.
-      </p>
+    <p>
+      En este documental conoceremos más sobre el Barrio 9 de Octubre,
+      su historia, sus habitantes, sus costumbres y los cambios que
+      ha tenido con el paso del tiempo. A través de entrevistas y
+      testimonios, conoceremos las experiencias de quienes forman
+      parte de esta comunidad.
+    </p>
 
-      <video controls>
-        <source src="documental.mp4" type="video/mp4">
-        Tu navegador no puede reproducir este video.
-      </video>
+    <div class="video">
+      <div class="video-contenedor">
+        <iframe
+          src="https://www.youtube.com/embed/0usGfeIBVu4"
+          title="Documental Barrio 9 de Octubre"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
     </div>
   </section>
 
